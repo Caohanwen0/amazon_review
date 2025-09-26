@@ -1,0 +1,684 @@
+[MERCHANDISE] ASIN:B01JTDG084
+    [INFO]2023-1-20:
+        #STOCK_NUM: 
+    [INFO]2023-1-20:
+        #STOCK_MARK:>999
+    [INFO]2023-1-20:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-20:
+        #STAR_5_NUM:77
+    [INFO]2023-1-20:
+        #STAR_4_NUM:13
+    [INFO]2023-1-20:
+        #STAR_3_NUM:5
+    [INFO]2023-1-20:
+        #STAR_2_NUM:2
+    [INFO]2023-1-20:
+        #STAR_1_NUM:3
+    [INFO]2023-1-20:
+        #STAR_AVG:4.6
+    [INFO]2023-1-26:
+        #STOCK_NUM: 
+    [INFO]2023-1-26:
+        #STOCK_MARK:>999
+    [INFO]2023-1-26:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-26:
+        #STAR_5_NUM:77
+    [INFO]2023-1-26:
+        #STAR_4_NUM:13
+    [INFO]2023-1-26:
+        #STAR_3_NUM:5
+    [INFO]2023-1-26:
+        #STAR_2_NUM:2
+    [INFO]2023-1-26:
+        #STAR_1_NUM:3
+    [INFO]2023-1-26:
+        #STAR_AVG:4.6
+    [INFO]2023-1-28:
+        #STOCK_NUM: 
+    [INFO]2023-1-28:
+        #STOCK_MARK:>999
+    [INFO]2023-1-28:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-28:
+        #STAR_5_NUM:77
+    [INFO]2023-1-28:
+        #STAR_4_NUM:13
+    [INFO]2023-1-28:
+        #STAR_3_NUM:5
+    [INFO]2023-1-28:
+        #STAR_2_NUM:2
+    [INFO]2023-1-28:
+        #STAR_1_NUM:3
+    [INFO]2023-1-28:
+        #STAR_AVG:4.6
+    [INFO]2023-1-29:
+        #STOCK_NUM: 
+    [INFO]2023-1-29:
+        #STOCK_MARK:>999
+    [INFO]2023-1-29:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-29:
+        #STAR_5_NUM:77
+    [INFO]2023-1-29:
+        #STAR_4_NUM:13
+    [INFO]2023-1-29:
+        #STAR_3_NUM:5
+    [INFO]2023-1-29:
+        #STAR_2_NUM:2
+    [INFO]2023-1-29:
+        #STAR_1_NUM:3
+    [INFO]2023-1-29:
+        #STAR_AVG:4.6
+    [INFO]2023-1-30:
+        #STOCK_NUM: 
+    [INFO]2023-1-30:
+        #STOCK_MARK:>999
+    [INFO]2023-1-30:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-30:
+        #STAR_5_NUM:77
+    [INFO]2023-1-30:
+        #STAR_4_NUM:13
+    [INFO]2023-1-30:
+        #STAR_3_NUM:5
+    [INFO]2023-1-30:
+        #STAR_2_NUM:2
+    [INFO]2023-1-30:
+        #STAR_1_NUM:3
+    [INFO]2023-1-30:
+        #STAR_AVG:4.6
+    [INFO]2023-1-31:
+        #STOCK_NUM: 
+    [INFO]2023-1-31:
+        #STOCK_MARK:>999
+    [INFO]2023-1-31:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-1-31:
+        #STAR_5_NUM:77
+    [INFO]2023-1-31:
+        #STAR_4_NUM:13
+    [INFO]2023-1-31:
+        #STAR_3_NUM:5
+    [INFO]2023-1-31:
+        #STAR_2_NUM:2
+    [INFO]2023-1-31:
+        #STAR_1_NUM:3
+    [INFO]2023-1-31:
+        #STAR_AVG:4.6
+    [INFO]2023-2-1:
+        #STOCK_NUM: 
+    [INFO]2023-2-1:
+        #STOCK_MARK:>999
+    [INFO]2023-2-1:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-2-1:
+        #STAR_5_NUM:77
+    [INFO]2023-2-1:
+        #STAR_4_NUM:13
+    [INFO]2023-2-1:
+        #STAR_3_NUM:5
+    [INFO]2023-2-1:
+        #STAR_2_NUM:2
+    [INFO]2023-2-1:
+        #STAR_1_NUM:3
+    [INFO]2023-2-1:
+        #STAR_AVG:4.6
+    [INFO]2023-2-25:
+        #OLD_RANK:80
+    [INFO]2023-2-25:
+        #OLD_RANK_PAGE:2
+    [INFO]2023-2-25:
+        #OLD_RANK_ORDER:30
+    [INFO]2023-2-26:
+        #OLD_RANK:117
+    [INFO]2023-2-26:
+        #OLD_RANK_PAGE:3
+    [INFO]2023-2-26:
+        #OLD_RANK_ORDER:17
+    [INFO]2023-2-27:
+        #OLD_RANK:143
+    [INFO]2023-2-27:
+        #OLD_RANK_PAGE:3
+    [INFO]2023-2-27:
+        #OLD_RANK_ORDER:43
+    [INFO]2023-2-28:
+        #OLD_RANK:34
+    [INFO]2023-2-28:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-2-28:
+        #OLD_RANK_ORDER:34
+    [INFO]2023-2-5:
+        #ITEM_KIND:home and kitchen
+    [INFO]2023-2-5:
+        #ITEM_PAGE:36
+    [INFO]2023-2-5:
+        #ITEM_ORDER:9
+    [INFO]2023-2-5:
+        #ITEM_RATINGS_NUM:119447
+    [INFO]2023-2-5:
+        #AMAZON_CHOICE:0
+    [INFO]2023-2-5:
+        #AMAZON_PRIME:0
+    [INFO]2023-2-5:
+        #SPONSORED:0
+    [INFO]2023-2-5:
+        #ITEM_RATING_5:4.6
+    [INFO]2023-2-5:
+        #PRICE_MIN:8.39
+    [INFO]2023-2-5:
+        #PRICE_MAX:8.39
+    [INFO]2023-2-5:
+        #PRICE_UNIT:
+    [INFO]2023-2-5:
+        #ITEM_TITLE:Greater Goods Gray Food Scale - Digital Display Shows Weight in Grams, Ounces, Milliliters, and Pounds | Perfect for Meal Prep, Cooking, and Baking | A Kitchen Necessity Designed in St. Louis
+    [INFO]2023-2-5:
+        #FULLURL:http://amazon.com/Greater-Goods-Gray-Food-Scale/dp/B01JTDG084/ref=sr_1_849?crid=1UF9J6Q4BCNWG&keywords=home+and+kitchen&qid=1675527075&s=home-garden&sprefix=home+and+kitchen%2Cgarden%2C1333&sr=1-849
+    [INFO]2023-2-5:
+        #STOCK_NUM: 
+    [INFO]2023-2-5:
+        #STOCK_MARK:>999
+    [INFO]2023-2-5:
+        #KEY_WORDS:['easy to use', 'extra battery', 'easy to store', 'food scale', 'highly recommend', 'stopped working', 'easy to clean', 'great price', 'super easy', 'take up much', 'portion control', 'comes with an extra', 'battery life', 'great little', 'great scale', 'job done', 'definitely recommend', 'low battery', 'perfect size', 'sleek design']
+    [INFO]2023-2-5:
+        #STAR_5_NUM:77
+    [INFO]2023-2-5:
+        #STAR_4_NUM:13
+    [INFO]2023-2-5:
+        #STAR_3_NUM:5
+    [INFO]2023-2-5:
+        #STAR_2_NUM:2
+    [INFO]2023-2-5:
+        #STAR_1_NUM:3
+    [INFO]2023-2-5:
+        #STAR_AVG:4.6
+    [INFO]2023-3-1:
+        #OLD_RANK:28
+    [INFO]2023-3-1:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-1:
+        #OLD_RANK_ORDER:28
+    [INFO]2023-3-10:
+        #OLD_RANK:#23
+    [INFO]2023-3-10:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-10:
+        #OLD_RANK_ORDER:23
+    [INFO]2023-3-10:
+        #STOCK_NUM: 
+    [INFO]2023-3-10:
+        #STOCK_MARK:>999
+    [INFO]2023-3-11:
+        #OLD_RANK:#29
+    [INFO]2023-3-11:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-11:
+        #OLD_RANK_ORDER:29
+    [INFO]2023-3-11:
+        #STOCK_NUM: 
+    [INFO]2023-3-11:
+        #STOCK_MARK:>999
+    [INFO]2023-3-12:
+        #OLD_RANK:#29
+    [INFO]2023-3-12:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-12:
+        #OLD_RANK_ORDER:29
+    [INFO]2023-3-12:
+        #STOCK_NUM: 
+    [INFO]2023-3-12:
+        #STOCK_MARK:>999
+    [INFO]2023-3-13:
+        #OLD_RANK:#33
+    [INFO]2023-3-13:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-13:
+        #OLD_RANK_ORDER:33
+    [INFO]2023-3-13:
+        #STOCK_NUM: 
+    [INFO]2023-3-13:
+        #STOCK_MARK:>999
+    [INFO]2023-3-14:
+        #OLD_RANK:#22
+    [INFO]2023-3-14:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-14:
+        #OLD_RANK_ORDER:22
+    [INFO]2023-3-14:
+        #STOCK_NUM: 
+    [INFO]2023-3-14:
+        #STOCK_MARK:>999
+    [INFO]2023-3-16:
+        #OLD_RANK:#30
+    [INFO]2023-3-16:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-16:
+        #OLD_RANK_ORDER:30
+    [INFO]2023-3-16:
+        #STOCK_NUM: 
+    [INFO]2023-3-16:
+        #STOCK_MARK:>999
+    [INFO]2023-3-17:
+        #OLD_RANK:#28
+    [INFO]2023-3-17:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-17:
+        #OLD_RANK_ORDER:28
+    [INFO]2023-3-17:
+        #STOCK_NUM: 
+    [INFO]2023-3-17:
+        #STOCK_MARK:>999
+    [INFO]2023-3-18:
+        #OLD_RANK:#39
+    [INFO]2023-3-18:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-18:
+        #OLD_RANK_ORDER:39
+    [INFO]2023-3-18:
+        #STOCK_NUM: 
+    [INFO]2023-3-18:
+        #STOCK_MARK:>999
+    [INFO]2023-3-19:
+        #OLD_RANK:#40
+    [INFO]2023-3-19:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-19:
+        #OLD_RANK_ORDER:40
+    [INFO]2023-3-19:
+        #STOCK_NUM: 
+    [INFO]2023-3-19:
+        #STOCK_MARK:>999
+    [INFO]2023-3-2:
+        #OLD_RANK:25
+    [INFO]2023-3-2:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-2:
+        #OLD_RANK_ORDER:25
+    [INFO]2023-3-20:
+        #OLD_RANK:#37
+    [INFO]2023-3-20:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-20:
+        #OLD_RANK_ORDER:37
+    [INFO]2023-3-20:
+        #STOCK_NUM: 
+    [INFO]2023-3-20:
+        #STOCK_MARK:>999
+    [INFO]2023-3-21:
+        #OLD_RANK:#32
+    [INFO]2023-3-21:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-21:
+        #OLD_RANK_ORDER:32
+    [INFO]2023-3-21:
+        #STOCK_NUM: 
+    [INFO]2023-3-21:
+        #STOCK_MARK:>999
+    [INFO]2023-3-22:
+        #OLD_RANK:#32
+    [INFO]2023-3-22:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-22:
+        #OLD_RANK_ORDER:32
+    [INFO]2023-3-22:
+        #STOCK_NUM: 
+    [INFO]2023-3-22:
+        #STOCK_MARK:>999
+    [INFO]2023-3-23:
+        #OLD_RANK:#30
+    [INFO]2023-3-23:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-23:
+        #OLD_RANK_ORDER:30
+    [INFO]2023-3-23:
+        #STOCK_NUM: 
+    [INFO]2023-3-23:
+        #STOCK_MARK:>999
+    [INFO]2023-3-24:
+        #OLD_RANK:#29
+    [INFO]2023-3-24:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-24:
+        #OLD_RANK_ORDER:29
+    [INFO]2023-3-24:
+        #STOCK_NUM: 
+    [INFO]2023-3-24:
+        #STOCK_MARK:>999
+    [INFO]2023-3-24:
+        #STAR_5_NUM:77
+    [INFO]2023-3-24:
+        #STAR_4_NUM:13
+    [INFO]2023-3-24:
+        #STAR_3_NUM:5
+    [INFO]2023-3-24:
+        #STAR_2_NUM:2
+    [INFO]2023-3-24:
+        #STAR_1_NUM:3
+    [INFO]2023-3-24:
+        #STAR_AVG:4.6
+    [INFO]2023-3-25:
+        #NEW_RANK:31
+    [INFO]2023-3-25:
+        #NEW_RANK_PAGE:1
+    [INFO]2023-3-25:
+        #NEW_RANK_ORDER:31
+    [INFO]2023-3-25:
+        #RATINGS_NUM:150703
+    [INFO]2023-3-25:
+        #RATING_5:4.6
+    [INFO]2023-3-25:
+        #PRICE:9.78
+    [INFO]2023-3-25:
+        #TITLE:Greater Goods Gray Food Scale - Digital Display Shows Weight in Grams, Ounces, Milliliters, and Pounds | Perfect for Meal Prep, Cooking, and Baking | A Kitchen Necessity Designed in St. Louis
+    [INFO]2023-3-26:
+        #NEW_RANK:42
+    [INFO]2023-3-26:
+        #NEW_RANK_PAGE:1
+    [INFO]2023-3-26:
+        #NEW_RANK_ORDER:42
+    [INFO]2023-3-26:
+        #RATINGS_NUM:150748
+    [INFO]2023-3-26:
+        #RATING_5:4.6
+    [INFO]2023-3-26:
+        #PRICE:9.78
+    [INFO]2023-3-26:
+        #TITLE:Greater Goods Gray Food Scale - Digital Display Shows Weight in Grams, Ounces, Milliliters, and Pounds | Perfect for Meal Prep, Cooking, and Baking | A Kitchen Necessity Designed in St. Louis
+    [INFO]2023-3-26:
+        #STOCK_NUM: 
+    [INFO]2023-3-26:
+        #STOCK_MARK:>999
+    [INFO]2023-3-26:
+        #STAR_5_NUM:77
+    [INFO]2023-3-26:
+        #STAR_4_NUM:13
+    [INFO]2023-3-26:
+        #STAR_3_NUM:5
+    [INFO]2023-3-26:
+        #STAR_2_NUM:2
+    [INFO]2023-3-26:
+        #STAR_1_NUM:3
+    [INFO]2023-3-26:
+        #STAR_AVG:4.6
+    [INFO]2023-3-3:
+        #OLD_RANK:21
+    [INFO]2023-3-3:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-3:
+        #OLD_RANK_ORDER:21
+    [INFO]2023-3-4:
+        #OLD_RANK:#21
+    [INFO]2023-3-4:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-4:
+        #OLD_RANK_ORDER:21
+    [INFO]2023-3-5:
+        #OLD_RANK:#23
+    [INFO]2023-3-5:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-5:
+        #OLD_RANK_ORDER:23
+    [INFO]2023-3-5:
+        #STOCK_NUM: 
+    [INFO]2023-3-5:
+        #STOCK_MARK:>999
+    [INFO]2023-3-6:
+        #OLD_RANK:#23
+    [INFO]2023-3-6:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-6:
+        #OLD_RANK_ORDER:23
+    [INFO]2023-3-6:
+        #OLD_RANK:#21
+    [INFO]2023-3-6:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-6:
+        #OLD_RANK_ORDER:21
+    [INFO]2023-3-6:
+        #STOCK_NUM: 
+    [INFO]2023-3-6:
+        #STOCK_MARK:>999
+    [INFO]2023-3-9:
+        #OLD_RANK:#23
+    [INFO]2023-3-9:
+        #OLD_RANK_PAGE:1
+    [INFO]2023-3-9:
+        #OLD_RANK_ORDER:23
+    [INFO]2023-3-9:
+        #STOCK_NUM: 
+    [INFO]2023-3-9:
+        #STOCK_MARK:>999
+    [REVIEW]
+        #ID:R2NFELF9TUEQ11
+    [REVIEW]
+        #ID:R2KX524YY8D38L
+    [REVIEW]
+        #ID:RLV4ZYA4EB3KW
+    [REVIEW]
+        #ID:R1CSBY86ZRGIEN
+    [REVIEW]
+        #ID:R3E2UZNRCVOKIR
+    [REVIEW]
+        #ID:R1BNTW37CNMZ6
+    [REVIEW]
+        #ID:R18Q64JO7HXD2S
+    [REVIEW]
+        #ID:R25CCAPUGPPX9T
+    [REVIEW]
+        #ID:R2JHBIORZFYJ4N
+    [REVIEW]
+        #ID:RSJFAJ8CN91EB
+    [REVIEW]
+        #ID:R15S6ZV0F4YCOM
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/71zEufMITAL._SY88.jpg', 'https://m.media-amazon.com/images/I/61T8dJEFHcL._SY88.jpg', 'https://m.media-amazon.com/images/I/51PoxGVeQbL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:26.938831
+    [REVIEW]
+        #ID:R1SYDX3OV2D67G
+    [REVIEW]
+        #ID:R3J8HVY6WW5HUD
+    [REVIEW]
+        #ID:RKY38FUBI7B45
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/71MaF-6ZVML._SY88.jpg', 'https://m.media-amazon.com/images/I/71yQFHdbxVL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:26.938831
+    [REVIEW]
+        #ID:R1YMC6Z7S84312
+    [REVIEW]
+        #ID:R33RT75YGIQ03V
+    [REVIEW]
+        #ID:R3FNCMID8E8KR
+    [REVIEW]
+        #ID:R2JO8PE6TGPVHN
+    [REVIEW]
+        #ID:R2TXUYZ9LEYE9F
+    [REVIEW]
+        #ID:R20MW4GQSK5T14
+    [REVIEW]
+        #ID:R1N2SN2MZHYPZ5
+    [REVIEW]
+        #ID:R34Z8JQH61CVCD
+    [REVIEW]
+        #ID:R3KR11WYEUZLH9
+    [REVIEW]
+        #ID:R1YH2WNW7NU8AP
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/71nadoGdWYL._SY88.jpg', 'https://m.media-amazon.com/images/I/71JKDFFQ2oL._SY88.jpg', 'https://m.media-amazon.com/images/I/61-8NT5ZGqL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:34.412287
+    [REVIEW]
+        #ID:R38K97V15G5G0V
+    [REVIEW]
+        #ID:R4KBUOENU3H7G
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/7132LFfOiVL._SY88.jpg', 'https://m.media-amazon.com/images/I/61sbcH7KMtL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:34.412287
+    [REVIEW]
+        #ID:RC7VQV8XLYZUG
+    [REVIEW]
+        #ID:R22YKWDVYNR4DS
+    [REVIEW]
+        #ID:R1FGC5ZN854EIY
+    [REVIEW]
+        #ID:RSQSAXGL21X18
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/71FKvbD7QJL._SY88.jpg', 'https://m.media-amazon.com/images/I/71TufukAJlL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:38.165681
+    [REVIEW]
+        #ID:R30988CO5NDLYE
+    [REVIEW]
+        #ID:R1MLQDXBTX7UWM
+    [REVIEW]
+        #ID:RMWY9XIX696HL
+    [REVIEW]
+        #ID:R2T602I0X3E7MP
+    [REVIEW]
+        #ID:R1ZY70NUHWLXZM
+    [REVIEW]
+        #ID:R2YL27EGIJNTQL
+    [REVIEW]
+        #ID:R1PH21IQDFNQ65
+    [REVIEW]
+        #ID:RLM4WUL0M2698
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/61sW4IrOPdL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:41.934714
+    [REVIEW]
+        #ID:R235VCSE0LFRVL
+    [REVIEW]
+        #ID:R3M7CCGK481Q8
+    [REVIEW]
+        #ID:RKE4G6WIBNT03
+    [REVIEW]
+        #ID:R174ZGR7QQOWB1
+    [REVIEW]
+        #ID:R3GD2WJJXTZYJF
+    [REVIEW]
+        #ID:R1DX83B3774T7F
+    [REVIEW]
+        #ID:R16WKHMGBFGF4I
+    [REVIEW]
+        #ID:RAWP08UK72KKD
+        #PICS:2023-2-5:['https://m.media-amazon.com/images/I/61BUxKe0RcL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-2-5:2023-02-05 12:00:41.934714
+    [REVIEW]
+        #ID:R1SLQWH31HT5HP
+    [REVIEW]
+        #ID:R2Z3W7UF7P15U9
+    [REVIEW]
+        #ID:R3VZZA6TA3JSBW
+    [REVIEW]
+        #ID:R2XU1YLOLTIO3M
+    [REVIEW]
+        #ID:R2JTJCL8K9E1P8
+    [REVIEW]
+        #ID:R3E3LNWL4S2XJ7
+        #PICS:2023-1-31:['https://m.media-amazon.com/images/I/71ciHiGd1FL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-1-31:2023-01-31 12:43:55.744437
+    [REVIEW]
+        #ID:R8QMPIZNXP2UH
+        #PICS:2023-1-31:['https://m.media-amazon.com/images/I/71B8rRbjwjL._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-1-31:2023-01-31 12:43:55.744437
+    [REVIEW]
+        #ID:R17DKCDJETTOJY
+    [REVIEW]
+        #ID:R9P2ZSD6OF30T
+    [REVIEW]
+        #ID:R1TN383LJ8DR4P
+        #PICS:2023-1-29:['https://m.media-amazon.com/images/I/61hSZWmhb+L._SY88.jpg', 'https://m.media-amazon.com/images/I/61vr5VAc5zL._SY88.jpg', 'https://m.media-amazon.com/images/I/614Ytn9T87L._SY88.jpg', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+        #PICS_TIME:2023-1-29:2023-01-29 10:53:31.189856
+    [REVIEW]
+        #ID:RNKODXY6ZNURR
+    [REVIEW]
+        #ID:R3OHRGRW1ZTZNZ
+    [REVIEW]
+        #ID:R3FDVTZW22T00D
+    [REVIEW]
+        #ID:R2QEA3WOMRMRR5
+    [REVIEW]
+        #ID:RNCBM168SRSWY
+    [REVIEW]
+        #ID:R1PZNEGEGD3KKD
+    [REVIEW]
+        #ID:R1S1ZQ8NNQPWHJ
+    [REVIEW]
+        #ID:REMYKAQ7DMRLO
+    [REVIEW]
+        #ID:R3AAENNE0MHPBK
+    [REVIEW]
+        #ID:R3PMTIUCNFAGZO
+    [REVIEW]
+        #ID:R2YXD69VKG9NC8
+    [REVIEW]
+        #ID:RR9OKSQA75QKR
+    [REVIEW]
+        #ID:R29H36Y7QCPVYK
+    [REVIEW]
+        #ID:R2DN1FG4J6MD05
+    [FEATURE]2023-1-20:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-1-20:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-1-20:
+        # 3:Accuracy with star 4.2/5.0
+        [FEATURE]2023-1-20:
+        # 4:Easy to use with star 4.1/5.0
+        [FEATURE]2023-1-26:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-1-26:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-1-26:
+        # 3:Accuracy with star 4.3/5.0
+        [FEATURE]2023-1-26:
+        # 4:Easy to use with star 4.2/5.0
+        [FEATURE]2023-1-28:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-1-28:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-1-28:
+        # 3:Accuracy with star 4.3/5.0
+        [FEATURE]2023-1-28:
+        # 4:Easy to use with star 4.2/5.0
+        [FEATURE]2023-1-29:
+        # 1:Versatility with star 4.5/5.0
+        [FEATURE]2023-1-29:
+        # 2:Portion size with star 4.5/5.0
+        [FEATURE]2023-1-29:
+        # 3:Easy to use with star 4.5/5.0
+        [FEATURE]2023-1-29:
+        # 4:Quality of material with star 4.5/5.0
+        [FEATURE]2023-1-29:
+        # 5:Durability with star 4.4/5.0
+        [FEATURE]2023-1-29:
+        # 6:Accuracy with star 4.4/5.0
+        [FEATURE]2023-1-30:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-1-30:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-1-30:
+        # 3:Accuracy with star 4.3/5.0
+        [FEATURE]2023-1-30:
+        # 4:Easy to use with star 4.2/5.0
+        [FEATURE]2023-1-31:
+        # 1:Versatility with star 4.5/5.0
+        [FEATURE]2023-1-31:
+        # 2:Portion size with star 4.5/5.0
+        [FEATURE]2023-1-31:
+        # 3:Easy to use with star 4.5/5.0
+        [FEATURE]2023-1-31:
+        # 4:Quality of material with star 4.5/5.0
+        [FEATURE]2023-1-31:
+        # 5:Durability with star 4.4/5.0
+        [FEATURE]2023-1-31:
+        # 6:Accuracy with star 4.4/5.0
+        [FEATURE]2023-2-1:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-2-1:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-2-1:
+        # 3:Accuracy with star 4.3/5.0
+        [FEATURE]2023-2-1:
+        # 4:Easy to use with star 4.2/5.0
+        [FEATURE]2023-2-5:
+        # 1:Light weight with star 4.9/5.0
+        [FEATURE]2023-2-5:
+        # 2:Easy to clean with star 4.7/5.0
+        [FEATURE]2023-2-5:
+        # 3:Accuracy with star 4.3/5.0
+        [FEATURE]2023-2-5:
+        # 4:Easy to use with star 4.2/5.0
+    

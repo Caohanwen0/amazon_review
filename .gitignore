@@ -1,0 +1,11 @@
+data/
+*.log
+logs/
+processed_data/
+pics/
+*.png
+.DS_Store
+__pycache__/
+.vscode/
+*.csv
+.env
